@@ -4,8 +4,8 @@ def add(a,b):
 #Funkcja odejmowania
 def subtract(a,b):
     return a-b
-def multiply(a,b):
-    return a*b
+def multiply(x,y):
+    return x*y
 def divide(a,b):
     return a/b
 def power(a,b):
